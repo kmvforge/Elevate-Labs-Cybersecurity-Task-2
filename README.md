@@ -1,160 +1,139 @@
-# Cyber Security Internship - Task 2
+# Cyber Security Internship – Task 2
 
-# Analyze a Phishing Email Sample
+## Analyze a Phishing Email Sample
 
-## Objective
+### Objective
 
-The objective of this task was to analyze a sample phishing email and identify characteristics commonly used in phishing attacks.
+The objective of this task was to analyze a publicly available sample phishing email to identify phishing characteristics, understand email spoofing techniques, recognize social engineering tactics, and improve awareness of email-based cyber threats.
 
 ---
 
 ## Tools Used
 
-- Sample Email (.txt)
-- Google Admin Toolbox Messageheader Analyzer (reference)
+- Sample Phishing Email (.txt)
+- Google Admin Toolbox Messageheader Analyzer (Reference)
 - GitHub
 
 ---
 
-# Procedure
+## Procedure
 
-### Step 1
+### Step 1: Obtained a Sample Phishing Email
 
-Obtained a sample phishing email.
+A publicly available phishing email sample was selected for educational analysis.
 
-### Step 2
+### Step 2: Examined the Sender's Email Address
 
-Examined the sender's email address.
+The sender's email address was inspected for signs of spoofing and domain impersonation.
 
-### Step 3
+### Step 3: Reviewed the Email Content
 
-Checked the email content for phishing characteristics.
+The email body was examined to identify suspicious language, requests, and phishing characteristics.
 
-### Step 4
+### Step 4: Inspected Hyperlinks
 
-Inspected hyperlinks for mismatched URLs.
+The links in the email were checked for suspicious or mismatched domains.
 
-### Step 5
+### Step 5: Reviewed Header Analysis
 
-Reviewed grammar, urgency, and social engineering techniques.
+A free online email header analyzer was explored as a reference. Since the sample email did not contain complete headers, the analysis focused on visible phishing indicators.
 
-### Step 6
+### Step 6: Documented the Findings
 
-Documented all phishing indicators.
-
----
-
-# Sample Email
-
-```
-From: PayPal Security <security@paypaI-support.com>
-
-Subject:
-Urgent! Your PayPal Account Has Been Limited
-
-Dear Customer,
-
-We noticed suspicious activity on your account.
-
-Please verify your account immediately.
-
-http://paypal-account-verify-login.com
-
-Failure to verify within 24 hours will result in permanent suspension.
-```
+All phishing indicators observed during the analysis were documented.
 
 ---
 
-# Phishing Indicators Identified
+## Phishing Indicators Identified
 
-## 1. Spoofed Sender Address
+### 1. Spoofed Sender Address
 
-The sender's domain attempts to imitate the legitimate PayPal domain.
+The sender's email address closely imitates a legitimate organization's domain.
 
-Example:
+### 2. Suspicious URL
 
-```
-paypaI-support.com
-```
+The email contains a fraudulent URL that differs from the official organization's website.
 
-instead of
+### 3. Urgent Language
 
-```
-paypal.com
-```
+The message pressures the recipient to take immediate action by threatening account suspension.
 
----
+### 4. Generic Greeting
 
-## 2. Suspicious Link
+The email begins with "Dear Customer" instead of addressing the recipient by name.
 
-The email contains a fake login URL.
+### 5. Social Engineering
 
-Legitimate:
+The email attempts to manipulate the recipient using fear and urgency.
 
-```
-https://www.paypal.com
-```
+### 6. Suspicious Domain Name
 
-Fake:
-
-```
-http://paypal-account-verify-login.com
-```
+The sender's domain contains slight modifications intended to deceive users.
 
 ---
 
-## 3. Urgent Language
+## Potential Security Risks
 
-The email attempts to create panic by threatening account suspension.
-
----
-
-## 4. Generic Greeting
-
-Uses:
-
-```
-Dear Customer
-```
-
-instead of the recipient's actual name.
+- Credential Theft
+- Financial Fraud
+- Identity Theft
+- Malware Infection
+- Unauthorized Account Access
 
 ---
 
-## 5. Social Engineering
-
-The attacker pressures the recipient into acting quickly without verification.
-
----
-
-## 6. Grammar and Formatting
-
-Minor grammatical issues and inconsistent formatting indicate a suspicious email.
-
----
-
-# Potential Risks
-
-- Credential theft
-- Financial fraud
-- Identity theft
-- Malware infection
-- Unauthorized account access
-
----
-
-# Security Recommendations
+## Security Recommendations
 
 - Verify the sender's email address.
-- Hover over links before clicking.
-- Never provide credentials through email links.
+- Inspect links before clicking.
+- Never provide credentials through unsolicited email links.
 - Enable Multi-Factor Authentication (MFA).
-- Report phishing emails to the email provider.
-- Delete suspicious emails immediately.
+- Keep systems and antivirus software updated.
+- Report phishing emails immediately.
+- Delete suspicious emails without interacting with them.
 
 ---
 
+## Interview Questions
 
-# Outcome
+### 1. What is phishing?
 
-Successfully analyzed a phishing email sample and identified common phishing indicators, email spoofing techniques, suspicious links, social engineering tactics, and security best practices.
+Phishing is a cyberattack in which attackers impersonate trusted organizations or individuals to steal sensitive information.
+
+### 2. How can you identify a phishing email?
+
+By checking the sender's address, suspicious links, urgent language, grammar mistakes, and unexpected attachments.
+
+### 3. What is email spoofing?
+
+Email spoofing is the act of forging the sender's email address to make it appear trustworthy.
+
+### 4. Why are phishing emails dangerous?
+
+They can lead to credential theft, financial loss, malware infections, and identity theft.
+
+### 5. How can you verify the sender's authenticity?
+
+By checking the sender's domain, reviewing email headers when available, and contacting the organization through official channels.
+
+### 6. What tools can analyze email headers?
+
+- Google Admin Toolbox Messageheader Analyzer
+- MXToolbox Header Analyzer
+- Microsoft Message Header Analyzer
+
+### 7. What actions should be taken on suspected phishing emails?
+
+Do not click links or download attachments. Report the email and delete it.
+
+### 8. How do attackers use social engineering in phishing?
+
+Attackers exploit emotions such as fear, urgency, curiosity, and trust to manipulate victims into revealing sensitive information.
+
+---
+
+## Outcome
+
+Successfully analyzed a sample phishing email and identified common phishing indicators, including sender spoofing, suspicious URLs, urgent language, generic greetings, and social engineering techniques. This task improved understanding of phishing attacks and email security best practices.
+
+> **Note:** A publicly available sample phishing email was used for educational and cybersecurity awareness purposes.
