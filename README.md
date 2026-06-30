@@ -94,44 +94,6 @@ The sender's domain contains slight modifications intended to deceive users.
 
 ---
 
-## Interview Questions
-
-### 1. What is phishing?
-
-Phishing is a cyberattack in which attackers impersonate trusted organizations or individuals to steal sensitive information.
-
-### 2. How can you identify a phishing email?
-
-By checking the sender's address, suspicious links, urgent language, grammar mistakes, and unexpected attachments.
-
-### 3. What is email spoofing?
-
-Email spoofing is the act of forging the sender's email address to make it appear trustworthy.
-
-### 4. Why are phishing emails dangerous?
-
-They can lead to credential theft, financial loss, malware infections, and identity theft.
-
-### 5. How can you verify the sender's authenticity?
-
-By checking the sender's domain, reviewing email headers when available, and contacting the organization through official channels.
-
-### 6. What tools can analyze email headers?
-
-- Google Admin Toolbox Messageheader Analyzer
-- MXToolbox Header Analyzer
-- Microsoft Message Header Analyzer
-
-### 7. What actions should be taken on suspected phishing emails?
-
-Do not click links or download attachments. Report the email and delete it.
-
-### 8. How do attackers use social engineering in phishing?
-
-Attackers exploit emotions such as fear, urgency, curiosity, and trust to manipulate victims into revealing sensitive information.
-
----
-
 ## Outcome
 
 Successfully analyzed a sample phishing email and identified common phishing indicators, including sender spoofing, suspicious URLs, urgent language, generic greetings, and social engineering techniques. This task improved understanding of phishing attacks and email security best practices.
